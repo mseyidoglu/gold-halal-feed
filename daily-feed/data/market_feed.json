@@ -1,155 +1,155 @@
 {
   "schema_version": 1,
-  "updated_at_epoch_ms": 1798595452921,
-  "updated_at_iso": "2026-12-30T01:50:52Z",
+  "updated_at_epoch_ms": 1798626384366,
+  "updated_at_iso": "2026-12-30T10:26:24Z",
   "gold": {
-    "ounce_price_usd": 3554.15,
+    "ounce_price_usd": 3547.46,
     "usd_to_sar_rate": 3.75,
-    "daily_change_percent": -0.06,
+    "daily_change_percent": -0.13,
     "history_6m": [
       {
-        "date": "2026-06-29",
-        "price_usd": 4038.9
+        "date": "2026-06-30",
+        "price_usd": 4038.5
       },
       {
-        "date": "2026-07-02",
-        "price_usd": 4125.7
+        "date": "2026-07-06",
+        "price_usd": 4167.5
       },
       {
-        "date": "2026-07-09",
-        "price_usd": 4140.8
+        "date": "2026-07-10",
+        "price_usd": 4113.7
       },
       {
-        "date": "2026-07-14",
-        "price_usd": 4069.7
+        "date": "2026-07-15",
+        "price_usd": 4051.8
       },
       {
-        "date": "2026-07-20",
-        "price_usd": 4015.9
+        "date": "2026-07-21",
+        "price_usd": 4076.4
       },
       {
-        "date": "2026-07-24",
-        "price_usd": 4070.8
+        "date": "2026-07-27",
+        "price_usd": 4077.0
       },
       {
-        "date": "2026-07-29",
-        "price_usd": 4036.3
+        "date": "2026-07-30",
+        "price_usd": 4100.1
       },
       {
-        "date": "2026-08-04",
-        "price_usd": 4152.6
+        "date": "2026-08-05",
+        "price_usd": 4305.2
       },
       {
-        "date": "2026-08-10",
-        "price_usd": 4419.7
+        "date": "2026-08-11",
+        "price_usd": 4441.1
       },
       {
-        "date": "2026-08-13",
-        "price_usd": 4420.4
+        "date": "2026-08-14",
+        "price_usd": 4437.3
       },
       {
-        "date": "2026-08-19",
-        "price_usd": 4545.3
+        "date": "2026-08-20",
+        "price_usd": 4571.4
       },
       {
-        "date": "2026-08-25",
-        "price_usd": 4694.5
+        "date": "2026-08-26",
+        "price_usd": 4653.3
       },
       {
-        "date": "2026-08-28",
-        "price_usd": 4529.9
+        "date": "2026-08-31",
+        "price_usd": 4481.5
       },
       {
-        "date": "2026-09-03",
-        "price_usd": 4539.9
+        "date": "2026-09-04",
+        "price_usd": 4476.6
       },
       {
-        "date": "2026-09-10",
-        "price_usd": 4407.3
+        "date": "2026-09-11",
+        "price_usd": 4408.9
       },
       {
-        "date": "2026-09-15",
-        "price_usd": 4332.8
+        "date": "2026-09-16",
+        "price_usd": 4387.5
       },
       {
-        "date": "2026-09-21",
-        "price_usd": 4383.9
+        "date": "2026-09-22",
+        "price_usd": 4376.4
       },
       {
-        "date": "2026-09-25",
-        "price_usd": 4321.2
+        "date": "2026-09-28",
+        "price_usd": 4168.4
       },
       {
-        "date": "2026-09-30",
-        "price_usd": 4186.7
+        "date": "2026-10-01",
+        "price_usd": 4202.3
       },
       {
-        "date": "2026-10-06",
-        "price_usd": 4187.1
+        "date": "2026-10-07",
+        "price_usd": 4140.7
       },
       {
-        "date": "2026-10-12",
-        "price_usd": 4190.6
+        "date": "2026-10-13",
+        "price_usd": 4177.3
       },
       {
-        "date": "2026-10-15",
-        "price_usd": 4170.1
+        "date": "2026-10-16",
+        "price_usd": 4181.1
       },
       {
-        "date": "2026-10-21",
-        "price_usd": 4150.0
+        "date": "2026-10-22",
+        "price_usd": 4060.4
       },
       {
-        "date": "2026-10-27",
-        "price_usd": 4074.6
+        "date": "2026-10-28",
+        "price_usd": 4051.6
       },
       {
-        "date": "2026-10-30",
-        "price_usd": 3898.9
+        "date": "2026-11-02",
+        "price_usd": 3969.6
       },
       {
-        "date": "2026-11-05",
-        "price_usd": 4113.5
+        "date": "2026-11-06",
+        "price_usd": 4074.9
       },
       {
-        "date": "2026-11-11",
-        "price_usd": 4000.5
+        "date": "2026-11-12",
+        "price_usd": 3885.3
       },
       {
-        "date": "2026-11-16",
-        "price_usd": 3853.0
+        "date": "2026-11-17",
+        "price_usd": 3864.2
       },
       {
-        "date": "2026-11-20",
-        "price_usd": 3515.4
+        "date": "2026-11-23",
+        "price_usd": 3651.4
       },
       {
-        "date": "2026-11-27",
-        "price_usd": 3639.6
+        "date": "2026-11-30",
+        "price_usd": 3665.8
       },
       {
-        "date": "2026-12-02",
-        "price_usd": 3679.5
+        "date": "2026-12-03",
+        "price_usd": 3770.9
       },
       {
-        "date": "2026-12-08",
-        "price_usd": 3797.1
+        "date": "2026-12-09",
+        "price_usd": 3801.8
       },
       {
-        "date": "2026-12-14",
-        "price_usd": 3689.6
+        "date": "2026-12-15",
+        "price_usd": 3738.1
       },
       {
-        "date": "2026-12-17",
-        "price_usd": 3734.6
+        "date": "2026-12-18",
+        "price_usd": 3677.9
       },
       {
-        "date": "2026-12-23",
-        "price_usd": 3618.6
+        "date": "2026-12-24",
+        "price_usd": 3646.7
       },
       {
         "date": "2026-12-30",
-        "price_usd": 3554.15
+        "price_usd": 3547.46
       }
     ]
   },
@@ -332,8 +332,8 @@
       "category": "SPWO_GLOBAL",
       "company_name_ar": "سامسونج للإلكترونيات",
       "company_name_en": "Samsung Electronics",
-      "price_usd": 123.27,
-      "price_sar": 462.26,
+      "price_usd": 140.88,
+      "price_sar": 528.3,
       "daily_change_percent": -2.76,
       "weight_or_rating_percent": 3.21,
       "weight_label_ar": "الوزن بالصندوق",
@@ -344,9 +344,9 @@
       "category": "SPWO_GLOBAL",
       "company_name_ar": "ميديا تك",
       "company_name_en": "MediaTek Inc.",
-      "price_usd": 109.63,
-      "price_sar": 411.11,
-      "daily_change_percent": -1.22,
+      "price_usd": 112.34,
+      "price_sar": 421.28,
+      "daily_change_percent": 1.22,
       "weight_or_rating_percent": 3.09,
       "weight_label_ar": "الوزن بالصندوق",
       "sector_ar": "أشباه الموصلات"
@@ -368,9 +368,9 @@
       "category": "SPWO_GLOBAL",
       "company_name_ar": "إس كيه هاينكس",
       "company_name_en": "SK hynix Inc.",
-      "price_usd": 783.3,
-      "price_sar": 2937.38,
-      "daily_change_percent": -3.28,
+      "price_usd": 899.2,
+      "price_sar": 3372.0,
+      "daily_change_percent": -2.85,
       "weight_or_rating_percent": 2.72,
       "weight_label_ar": "الوزن بالصندوق",
       "sector_ar": "الذاكرة والرقائق"
@@ -380,9 +380,9 @@
       "category": "SPWO_GLOBAL",
       "company_name_ar": "روش القابضة",
       "company_name_en": "Roche Holding AG",
-      "price_usd": 59.02,
-      "price_sar": 221.33,
-      "daily_change_percent": -0.89,
+      "price_usd": 59.07,
+      "price_sar": 221.51,
+      "daily_change_percent": -0.81,
       "weight_or_rating_percent": 1.76,
       "weight_label_ar": "الوزن بالصندوق",
       "sector_ar": "الرعاية الصحية"
@@ -416,9 +416,9 @@
       "category": "SPWO_GLOBAL",
       "company_name_ar": "نستله",
       "company_name_en": "Nestlé S.A.",
-      "price_usd": 100.09,
-      "price_sar": 375.34,
-      "daily_change_percent": -0.47,
+      "price_usd": 100.1,
+      "price_sar": 375.38,
+      "daily_change_percent": -0.56,
       "weight_or_rating_percent": 1.37,
       "weight_label_ar": "الوزن بالصندوق",
       "sector_ar": "السلع الاستهلاكية"
@@ -429,8 +429,8 @@
       "company_name_ar": "أرامكو السعودية",
       "company_name_en": "Saudi Aramco",
       "price_usd": 7.0,
-      "price_sar": 26.24,
-      "daily_change_percent": 0.31,
+      "price_sar": 26.26,
+      "daily_change_percent": 0.08,
       "weight_or_rating_percent": 15.8,
       "weight_label_ar": "الوزن التقديري",
       "sector_ar": "الطاقة"
@@ -440,9 +440,9 @@
       "category": "SAUDI_TADAWUL",
       "company_name_ar": "مصرف الراجحي",
       "company_name_en": "Al Rajhi Bank",
-      "price_usd": 15.45,
-      "price_sar": 57.95,
-      "daily_change_percent": -1.19,
+      "price_usd": 15.57,
+      "price_sar": 58.4,
+      "daily_change_percent": 0.78,
       "weight_or_rating_percent": 14.9,
       "weight_label_ar": "الوزن التقديري",
       "sector_ar": "المصارف الإسلامية"
@@ -452,9 +452,9 @@
       "category": "SAUDI_TADAWUL",
       "company_name_ar": "معادن",
       "company_name_en": "Ma'aden",
-      "price_usd": 14.36,
-      "price_sar": 53.85,
-      "daily_change_percent": 1.22,
+      "price_usd": 14.57,
+      "price_sar": 54.65,
+      "daily_change_percent": 1.49,
       "weight_or_rating_percent": 7.6,
       "weight_label_ar": "الوزن التقديري",
       "sector_ar": "التعدين والمعادن"
@@ -464,9 +464,9 @@
       "category": "SAUDI_TADAWUL",
       "company_name_ar": "STC الاتصالات السعودية",
       "company_name_en": "stc Group",
-      "price_usd": 10.96,
-      "price_sar": 41.1,
-      "daily_change_percent": 0.54,
+      "price_usd": 10.88,
+      "price_sar": 40.8,
+      "daily_change_percent": -0.73,
       "weight_or_rating_percent": 6.8,
       "weight_label_ar": "الوزن التقديري",
       "sector_ar": "الاتصالات"
@@ -476,9 +476,9 @@
       "category": "SAUDI_TADAWUL",
       "company_name_ar": "أكوا باور",
       "company_name_en": "ACWA Power",
-      "price_usd": 44.27,
-      "price_sar": 166.0,
-      "daily_change_percent": -0.6,
+      "price_usd": 44.64,
+      "price_sar": 167.4,
+      "daily_change_percent": 0.84,
       "weight_or_rating_percent": 6.2,
       "weight_label_ar": "الوزن التقديري",
       "sector_ar": "المرافق والطاقة"
@@ -488,9 +488,9 @@
       "category": "SAUDI_TADAWUL",
       "company_name_ar": "مصرف الإنماء",
       "company_name_en": "Alinma Bank",
-      "price_usd": 5.55,
-      "price_sar": 20.8,
-      "daily_change_percent": 0.39,
+      "price_usd": 5.51,
+      "price_sar": 20.65,
+      "daily_change_percent": -0.72,
       "weight_or_rating_percent": 5.4,
       "weight_label_ar": "الوزن التقديري",
       "sector_ar": "المصارف الإسلامية"
@@ -500,9 +500,9 @@
       "category": "SAUDI_TADAWUL",
       "company_name_ar": "سابك",
       "company_name_en": "SABIC",
-      "price_usd": 12.9,
-      "price_sar": 48.38,
-      "daily_change_percent": 0.58,
+      "price_usd": 12.83,
+      "price_sar": 48.12,
+      "daily_change_percent": -0.54,
       "weight_or_rating_percent": 5.1,
       "weight_label_ar": "الوزن التقديري",
       "sector_ar": "البتروكيماويات"
@@ -512,9 +512,9 @@
       "category": "SAUDI_TADAWUL",
       "company_name_ar": "مجموعة د. سليمان الحبيب",
       "company_name_en": "Dr. Sulaiman Al Habib",
-      "price_usd": 52.13,
-      "price_sar": 195.5,
-      "daily_change_percent": 0.05,
+      "price_usd": 52.64,
+      "price_sar": 197.4,
+      "daily_change_percent": 0.97,
       "weight_or_rating_percent": 4.7,
       "weight_label_ar": "الوزن التقديري",
       "sector_ar": "الرعاية الصحية"
@@ -524,9 +524,9 @@
       "category": "SAUDI_TADAWUL",
       "company_name_ar": "بنك البلاد",
       "company_name_en": "Bank Albilad",
-      "price_usd": 5.25,
-      "price_sar": 19.67,
-      "daily_change_percent": 0.0,
+      "price_usd": 5.19,
+      "price_sar": 19.47,
+      "daily_change_percent": -1.02,
       "weight_or_rating_percent": 3.8,
       "weight_label_ar": "الوزن التقديري",
       "sector_ar": "المصارف الإسلامية"
@@ -536,9 +536,9 @@
       "category": "SAUDI_TADAWUL",
       "company_name_ar": "شركة عِلم",
       "company_name_en": "Elm Company",
-      "price_usd": 165.33,
-      "price_sar": 620.0,
-      "daily_change_percent": 0.9,
+      "price_usd": 163.2,
+      "price_sar": 612.0,
+      "daily_change_percent": -1.29,
       "weight_or_rating_percent": 3.4,
       "weight_label_ar": "الوزن التقديري",
       "sector_ar": "التقنية والحلول"
