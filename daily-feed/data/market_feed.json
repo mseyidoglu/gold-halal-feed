@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at_epoch_ms": 1798854706097,
-  "updated_at_iso": "2027-01-02T01:51:46Z",
+  "updated_at_epoch_ms": 1798884032946,
+  "updated_at_iso": "2027-01-02T10:00:32Z",
   "gold": {
     "ounce_price_usd": 3577.63,
     "usd_to_sar_rate": 3.75,
